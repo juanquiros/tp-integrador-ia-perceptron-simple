@@ -1,0 +1,2 @@
+# En este sprint no se requieren dependencias externas.
+# Las librerías de apoyo se evaluarán en próximos sprints.
